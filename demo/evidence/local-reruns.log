@@ -1,0 +1,128 @@
+Local reruns before applying the fix, December 14, 2026
+Demo PR https://github.com/commitkin/demo-actionview-rspec-rails/pull/1
+Production check https://github.com/commitkin/demo-actionview-rspec-rails/pull/1/checks?check_run_id=151628774203 (commitkin App 2043789)
+Base afab2cdb3ed55b7450af23fa1d8bafdc26410467 (Rails 3e46bf2f10645bd83770b4fadf327757064d2df2)
+Head 8ec9144ca9fb3f9a5e44ac4903b426733aa52586 (Rails fd5ffed45bb2b1e4cab5e39910e07d851e90deb1)
+Proposed merge 7cbba4f0925865d6366b44dd5bb45af453333663 (same tree as head)
+Consumer commitkin/demo-rspec-rails-actionview 01a6050917ba2648c65981f933c75e9625ad191e
+Original rspec-rails 1fc6126ea2fa5c39e2a3d33b31d36a5dc2f960b8
+Image ruby:3.4.8-bookworm@sha256:414d93f64867bcb587aefa61cb77141a2464f0bb9cff30a05044c6341c0a9450
+Command bundle exec rspec spec/rspec/rails/example/view_example_group_spec.rb:243 --seed 2915 --format documentation
+
+Rebuilt the GitHub merge archive with the upstream gemspec using Commitkin's runner/assets/suite.rb
+(SHA256 b4712fba230fb5871d257662fa06ee4629056d5a59610cad393c26689899ff59).
+The gem SHA256 matches both hosted candidate attempts. Local dependencies were installed separately
+from the same lock, so the installed dependency digest differs from Actions. It stays constant locally.
+All local attempts ran in fresh network-disabled Linux amd64 containers using the test mode of suite.rb.
+merge-candidate
+Successfully installed actionview-8.2.0.alpha
+1 gem installed
+Resolving dependencies...
+Bundle complete! 10 Gemfile dependencies, 53 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+COMMITKIN_BUNDLE {"installed":"98136c95af568e240bd05f7296eb5d3b0ddf33f17303ff5430e15cc422ccd3c8","dependencies":"2a763fba86485bf8bb8b8a8fee9123224a2f97671f75a2bfa974cff93b8c92e7","artifact":"98136c95af568e240bd05f7296eb5d3b0ddf33f17303ff5430e15cc422ccd3c8"}
+COMMITKIN_TEST_START
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux], Bundler 2.6.9
+Consumer Gemfile.lock SHA256 b7d1388535703deaff620ce4731e9b8ecd7d50ea49e9478942f4b28bb6c389c7
+actionview-8.2.0.alpha /tmp/commitkin-gem-20261214-1-75bwqw/gems/actionview-8.2.0.alpha lib SHA256 fcbcc4e26250b24870968d436731b16a0ad5237edb0698b4c82e3ecbac6c7a6e
+actionpack-8.2.0.alpha /work/vendor/rails/actionpack lib SHA256 fd682399049b643791cb60dd9b45979c5888c27d90c7c9486ea7b150b82795b8
+activesupport-8.2.0.alpha /work/vendor/rails/activesupport lib SHA256 1c2b40831af4e51ea690181e761371ed92c960b3529c678b384bdff253bcb756
+railties-8.2.0.alpha /work/vendor/rails/railties lib SHA256 7e55e0a96d96af26d34e036a09ae2e0bb18e47cc29dd61c37617da9938e37ef1
+rspec-rails-8.1.0.pre /work lib SHA256 5562677ffa170e480e8794b8aa813a52cfef1ae84c500e2815113c41f412d369
+rspec-core-3.13.6 /work/vendor/rspec/rspec-core lib SHA256 eb2edf76466044db9457612ca9e83843518845f28b59ad6cf30cae883a20ee8e
+rspec-support-3.13.7 /work/vendor/rspec/rspec-support lib SHA256 0baefb6587b20bf81b0cfa3bcd8372cc34b81f0445b27353d501739345368800
+rspec-mocks-3.13.8 /work/vendor/rspec/rspec-mocks lib SHA256 8d23d55b31107e2060f9ca0e1aae28c1a8e35f91f0dd6db087b40965d9793897
+rspec-expectations-3.13.5 /work/vendor/rspec/rspec-expectations lib SHA256 1a259bfca363a530d7a984926bd1c64a85a8c2e92eb6653b9d94a3ea1b35b20a
+_prefixes /tmp/commitkin-gem-20261214-1-75bwqw/gems/actionview-8.2.0.alpha/lib/action_view/view_paths.rb:23 SHA256 00bd432cfe45c2509817a82f2cf8eaa90c530ddff93673ec9fa4f5d0c6b56c6d
+rspec-rails 8.1.0.pre /work/lib/rspec/rails/example/view_example_group.rb SHA256 89b9b43d2af0e07d5ed7faeaa6f07178f9293e532160d3f150605c063ddaf234
+View spec SHA256 1a6f541d9432e5297763a4bd51019dec8a50ef1d326f8f291400408bc8decacd
+Run options: include {locations: {"./spec/rspec/rails/example/view_example_group_spec.rb" => [243]}}
+
+Randomized with seed 2915
+
+RSpec::Rails::ViewExampleGroup
+  #view
+    is accessible to configuration-level hooks (FAILED - 1)
+Verified 61 Action View files from /tmp/commitkin-gem-20261214-1-75bwqw/gems/actionview-8.2.0.alpha
+
+Failures:
+
+  1) RSpec::Rails::ViewExampleGroup#view is accessible to configuration-level hooks
+     Failure/Error: expect(failure_reporter.exceptions).to eq []
+
+       expected: []
+            got: [#<FrozenError: can't modify frozen Array: ["", "action_view/test_case/test"]>]
+
+       (compared using ==)
+
+       Diff:
+       @@ -1 +1 @@
+       -[]
+       +[#<FrozenError: can't modify frozen Array: ["", "action_view/test_case/test"]>]
+     [backtrace omitted]
+
+Finished in 0.02928 seconds (files took 0.68125 seconds to load)
+1 example, 1 failure
+
+Failed examples:
+
+rspec ./spec/rspec/rails/example/view_example_group_spec.rb:243 # RSpec::Rails::ViewExampleGroup#view is accessible to configuration-level hooks
+
+Randomized with seed 2915
+
+
+merge-retry
+Successfully installed actionview-8.2.0.alpha
+1 gem installed
+Resolving dependencies...
+Bundle complete! 10 Gemfile dependencies, 53 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+COMMITKIN_BUNDLE {"installed":"98136c95af568e240bd05f7296eb5d3b0ddf33f17303ff5430e15cc422ccd3c8","dependencies":"2a763fba86485bf8bb8b8a8fee9123224a2f97671f75a2bfa974cff93b8c92e7","artifact":"98136c95af568e240bd05f7296eb5d3b0ddf33f17303ff5430e15cc422ccd3c8"}
+COMMITKIN_TEST_START
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux], Bundler 2.6.9
+Consumer Gemfile.lock SHA256 b7d1388535703deaff620ce4731e9b8ecd7d50ea49e9478942f4b28bb6c389c7
+actionview-8.2.0.alpha /tmp/commitkin-gem-20261214-1-auk2j7/gems/actionview-8.2.0.alpha lib SHA256 fcbcc4e26250b24870968d436731b16a0ad5237edb0698b4c82e3ecbac6c7a6e
+actionpack-8.2.0.alpha /work/vendor/rails/actionpack lib SHA256 fd682399049b643791cb60dd9b45979c5888c27d90c7c9486ea7b150b82795b8
+activesupport-8.2.0.alpha /work/vendor/rails/activesupport lib SHA256 1c2b40831af4e51ea690181e761371ed92c960b3529c678b384bdff253bcb756
+railties-8.2.0.alpha /work/vendor/rails/railties lib SHA256 7e55e0a96d96af26d34e036a09ae2e0bb18e47cc29dd61c37617da9938e37ef1
+rspec-rails-8.1.0.pre /work lib SHA256 5562677ffa170e480e8794b8aa813a52cfef1ae84c500e2815113c41f412d369
+rspec-core-3.13.6 /work/vendor/rspec/rspec-core lib SHA256 eb2edf76466044db9457612ca9e83843518845f28b59ad6cf30cae883a20ee8e
+rspec-support-3.13.7 /work/vendor/rspec/rspec-support lib SHA256 0baefb6587b20bf81b0cfa3bcd8372cc34b81f0445b27353d501739345368800
+rspec-mocks-3.13.8 /work/vendor/rspec/rspec-mocks lib SHA256 8d23d55b31107e2060f9ca0e1aae28c1a8e35f91f0dd6db087b40965d9793897
+rspec-expectations-3.13.5 /work/vendor/rspec/rspec-expectations lib SHA256 1a259bfca363a530d7a984926bd1c64a85a8c2e92eb6653b9d94a3ea1b35b20a
+_prefixes /tmp/commitkin-gem-20261214-1-auk2j7/gems/actionview-8.2.0.alpha/lib/action_view/view_paths.rb:23 SHA256 00bd432cfe45c2509817a82f2cf8eaa90c530ddff93673ec9fa4f5d0c6b56c6d
+rspec-rails 8.1.0.pre /work/lib/rspec/rails/example/view_example_group.rb SHA256 89b9b43d2af0e07d5ed7faeaa6f07178f9293e532160d3f150605c063ddaf234
+View spec SHA256 1a6f541d9432e5297763a4bd51019dec8a50ef1d326f8f291400408bc8decacd
+Run options: include {locations: {"./spec/rspec/rails/example/view_example_group_spec.rb" => [243]}}
+
+Randomized with seed 2915
+
+RSpec::Rails::ViewExampleGroup
+  #view
+    is accessible to configuration-level hooks (FAILED - 1)
+Verified 61 Action View files from /tmp/commitkin-gem-20261214-1-auk2j7/gems/actionview-8.2.0.alpha
+
+Failures:
+
+  1) RSpec::Rails::ViewExampleGroup#view is accessible to configuration-level hooks
+     Failure/Error: expect(failure_reporter.exceptions).to eq []
+
+       expected: []
+            got: [#<FrozenError: can't modify frozen Array: ["", "action_view/test_case/test"]>]
+
+       (compared using ==)
+
+       Diff:
+       @@ -1 +1 @@
+       -[]
+       +[#<FrozenError: can't modify frozen Array: ["", "action_view/test_case/test"]>]
+     [backtrace omitted]
+
+Finished in 0.03163 seconds (files took 0.69879 seconds to load)
+1 example, 1 failure
+
+Failed examples:
+
+rspec ./spec/rspec/rails/example/view_example_group_spec.rb:243 # RSpec::Rails::ViewExampleGroup#view is accessible to configuration-level hooks
+
+Randomized with seed 2915
